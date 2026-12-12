@@ -1,7 +1,7 @@
 
 // Wait until the website is fully loaded
 document.addEventListener("DOMContentLoaded", function () {
-
+ 
     console.log("Welcome to Mohammed Hasim's Portfolio!");
 
     // Automatically update the footer year
